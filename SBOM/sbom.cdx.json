@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/conmon/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "conmon",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "conmon"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.13-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5cb52bcf7be8bddc7edfabffcea75323719b8f7efef358061c8f478a46b2c4d2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "230c1f85e98c0f899c39048e601b027d821fc287628c2db940d8d1b128384ffb"
+        }
+      ],
+      "purl": "pkg:rpm/conmon@2.1.13-1",
+      "type": "library",
+      "version": "2.1.13-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "350992cb2fe4a69c0caddcade67be20462b21b4078dae00750e8da1774926d60"
+        }
+      ],
+      "name": "v2.1.13.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/containers/conmon/archive/refs/tags/v2.1.13.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.1.13.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/conmon/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "conmon",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "conmon"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.13-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5cb52bcf7be8bddc7edfabffcea75323719b8f7efef358061c8f478a46b2c4d2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "230c1f85e98c0f899c39048e601b027d821fc287628c2db940d8d1b128384ffb"
+        }
+      ],
+      "purl": "pkg:rpm/conmon@2.1.13-1",
+      "type": "library",
+      "version": "2.1.13-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

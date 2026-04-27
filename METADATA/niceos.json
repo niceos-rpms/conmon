@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:containers:conmon:*:*:*:*:*:*:*:*",
+      "reason": "github containers/conmon"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:conmon:conmon:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "glib-devel",
+      "go-md2man",
+      "libseccomp-devel",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "libseccomp",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/conmon@2.1.13-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "230c1f85e98c0f899c39048e601b027d821fc287628c2db940d8d1b128384ffb",
+  "metadata_format": 2,
+  "package_dir": "conmon",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/conmon.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.1.13.tar.gz",
+        "gost12": "7b90c16e116a120cfd61d91f95df1cfbfec2141f3766f93a1e4150a6d392ac30",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.1.13.tar.gz",
+        "remote_url": "https://github.com/containers/conmon/archive/refs/tags/v2.1.13.tar.gz",
+        "sha256": "350992cb2fe4a69c0caddcade67be20462b21b4078dae00750e8da1774926d60",
+        "size": 116624,
+        "token": "https://github.com/containers/conmon/archive/refs/tags/v2.1.13.tar.gz",
+        "wanted": "v2.1.13.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1.13-1",
+    "gost12": "9ebfe7ab628b7020157836ab1992446d119c79c6a9b47ddc4fa01d319b773f15",
+    "license": "Apache-2.0",
+    "name_tag": "conmon",
+    "preprocessed_sha256": "787dfbfc93bd0ffc4045bccaf4876d16359278bb482bad12c2f5e0aa826bc630",
+    "release": "1",
+    "sha256": "5cb52bcf7be8bddc7edfabffcea75323719b8f7efef358061c8f478a46b2c4d2",
+    "summary": "Container monitoring and management",
+    "url": "https://github.com/containers/conmon/",
+    "version": "2.1.13"
+  },
+  "upstream_hints": {
+    "github": [
+      "containers/conmon"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
